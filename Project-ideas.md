@@ -16,3 +16,4 @@
 	Determine if water is safe to go deep in
 
 - Look up most recent online news and stats of friends playing college and professional sports
+	"Next Game" "Average" "Last Game Stats"
