@@ -1,9 +1,14 @@
+# Computer Vision
 - Inclusive Images Challenge [Link](https://www.kaggle.com/c/inclusive-images-challenge?utm_medium=email&utm_source=intercom&utm_campaign=inclusive-images-launch)
+
      Helping algorithms fight unconscious biases
 
-- Autoencoders: deep learning version of PCA (Bret)
+- Pneumonia Detection Challenge
 
 - Handwriting to text, specifically for math symbols to LaTeX format
+
+# Other
+- Autoencoders: deep learning version of PCA (Bret)
 
 - Analyze one's own speech for tone/sentiment/word overuse
 	Potentially as part of an app or using data from app's already colleting personal data
