@@ -1,3 +1,5 @@
+- Autoencoders: deep learning version of PCA (Bret)
+
 - Handwriting to text, specifically for math symbols to LaTeX format
 
 - Analyze one's own speech for tone/sentiment/word overuse
