@@ -3,7 +3,7 @@
 
      Helping algorithms fight unconscious biases
 
-- Pneumonia Detection Challenge
+- Pneumonia Detection Challenge [Link](https://www.kaggle.com/c/rsna-pneumonia-detection-challenge?utm_medium=email&utm_source=intercom&utm_campaign=rsna+competition+2018)
 
 - Handwriting to text, specifically for math symbols to LaTeX format
 
