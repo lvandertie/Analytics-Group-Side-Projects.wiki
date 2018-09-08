@@ -1,3 +1,6 @@
+- Inclusive Images Challenge [Link](https://www.kaggle.com/c/inclusive-images-challenge?utm_medium=email&utm_source=intercom&utm_campaign=inclusive-images-launch)
+     Helping algorithms fight unconscious biases
+
 - Autoencoders: deep learning version of PCA (Bret)
 
 - Handwriting to text, specifically for math symbols to LaTeX format
