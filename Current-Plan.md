@@ -1,4 +1,4 @@
-1. Progress through Kaggle's Digit Recognizer R Tutorials (3-4 weeks) [Kaggle](https://www.kaggle.com/c/digit-recognizer)
+1. Progress through Kaggle's Digit Recognizer R Tutorials (3-4 weeks) [Kaggle Site](https://www.kaggle.com/c/digit-recognizer)
 * Understand basic algorithms
 * Understand what scoring/accuracy measurements are 
 * Learn how to tweak models for improvements
